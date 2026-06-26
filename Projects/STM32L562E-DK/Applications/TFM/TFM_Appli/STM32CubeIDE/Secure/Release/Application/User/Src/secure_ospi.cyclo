@@ -1,0 +1,9 @@
+secure_ospi.c:59:13:ospi_wait_clear	3
+secure_ospi.c:114:13:ospi_restore_mm	1
+secure_ospi.c:69:13:ospi_abort_mm	1
+secure_ospi.c:127:12:ospi_write_enable	1
+secure_ospi.c:187:12:ospi_wait_ready	5
+secure_ospi.c:251:6:SEC_OSPI_Init	2
+secure_ospi.c:294:5:SEC_OSPI_EraseSector	4
+secure_ospi.c:341:5:SEC_OSPI_Program	7
+secure_ospi.c:370:6:SEC_OSPI_ReadMM	1

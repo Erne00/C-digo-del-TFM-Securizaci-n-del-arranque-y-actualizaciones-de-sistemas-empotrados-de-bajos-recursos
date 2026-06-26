@@ -1,0 +1,8 @@
+tfm_app.c:303:13:tfm_sst_set_uid	2
+tfm_app.c:336:13:tfm_sst_read_uid	4
+tfm_app.c:280:13:tfm_app_print_menu	1
+tfm_app.c:360:13:tfm_its_set_uid	2
+tfm_app.c:393:13:tfm_its_read_uid	5
+tfm_app.c:413:6:dump_eat_token	3
+tfm_app.c:439:13:tfm_eat_test_circuit_sig.constprop	4
+tfm_app.c:94:6:tfm_app_menu	18

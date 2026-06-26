@@ -1,0 +1,5 @@
+dummy_nv_counters.c:108:21:tfm_plat_read_nv_counter.part.0	1
+dummy_nv_counters.c:59:21:tfm_plat_init_nv_counter	4
+dummy_nv_counters.c:108:21:tfm_plat_read_nv_counter	2
+dummy_nv_counters.c:128:21:tfm_plat_set_nv_counter	5
+dummy_nv_counters.c:172:21:tfm_plat_increment_nv_counter	3

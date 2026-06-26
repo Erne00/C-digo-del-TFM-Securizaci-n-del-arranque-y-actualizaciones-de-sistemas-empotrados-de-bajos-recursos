@@ -1,0 +1,5 @@
+fw_update_app.c:204:13:FW_UPDATE_PrintWelcome	1
+fw_update_app.c:217:26:FW_UPDATE_DownloadNewFirmware.constprop	7
+fw_update_app.c:82:6:FW_UPDATE_Run	9
+fw_update_app.c:301:19:Ymodem_HeaderPktRxCpltCallback	1
+fw_update_app.c:326:19:Ymodem_DataPktRxCpltCallback	5

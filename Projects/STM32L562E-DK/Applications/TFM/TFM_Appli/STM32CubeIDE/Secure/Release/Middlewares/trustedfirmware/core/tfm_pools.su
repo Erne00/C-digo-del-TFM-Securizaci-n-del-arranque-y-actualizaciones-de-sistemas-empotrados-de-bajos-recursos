@@ -1,0 +1,4 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/ipc/tfm_pools.c:22:9:tfm_pool_init	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/ipc/tfm_pools.c:58:7:tfm_pool_alloc	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/ipc/tfm_pools.c:80:6:tfm_pool_free	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/ipc/tfm_pools.c:90:6:is_valid_chunk_data_in_pool	0	static

@@ -1,0 +1,7 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/sha1_alt.c:61:6:mbedtls_sha1_init	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/sha1_alt.c:71:6:mbedtls_sha1_free	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/sha1_alt.c:80:6:mbedtls_sha1_clone	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/sha1_alt.c:89:5:mbedtls_sha1_starts_ret	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/sha1_alt.c:110:5:mbedtls_internal_sha1_process	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/sha1_alt.c:129:5:mbedtls_sha1_update_ret	32	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/sha1_alt.c:180:5:mbedtls_sha1_finish_ret	24	static

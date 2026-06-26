@@ -1,0 +1,13 @@
+loader.c:223:1:boot_initialize_area	8
+loader.c:265:1:boot_read_sectors	5
+loader.c:142:1:boot_read_image_headers	3
+loader.c:694:1:boot_update_security_counter.constprop	3
+loader.c:579:1:boot_validate_slot	17
+loader.c:295:1:boot_status_reset	1
+loader.c:315:1:boot_status_is_reset	3
+loader.c:332:1:boot_write_status	3
+loader.c:735:1:boot_erase_region	1
+loader.c:755:1:boot_copy_region	13
+loader.c:1726:1:context_boot_go	64
+loader.c:2039:1:boot_go	1
+loader.c:2045:1:split_go	8

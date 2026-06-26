@@ -1,0 +1,2 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/its_utils.c:10:14:its_utils_check_contained_in	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/its_utils.c:30:14:its_utils_validate_fid	0	static

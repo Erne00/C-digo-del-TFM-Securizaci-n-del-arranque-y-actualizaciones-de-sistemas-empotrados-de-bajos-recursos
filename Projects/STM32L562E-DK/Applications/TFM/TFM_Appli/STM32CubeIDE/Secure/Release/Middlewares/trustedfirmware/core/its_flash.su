@@ -1,0 +1,5 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/flash/its_flash.c:133:14:its_flash_init	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/flash/its_flash.c:138:14:its_flash_read	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/flash/its_flash.c:151:14:its_flash_write	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/flash/its_flash.c:164:14:its_flash_block_to_block_move	280	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/flash/its_flash.c:209:14:its_flash_erase_block	8	static

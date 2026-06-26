@@ -1,0 +1,2 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/tfm_ns_lock.c:31:9:tfm_ns_interface_dispatch	24	static,ignoring_inline_asm
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/tfm_ns_lock.c:46:19:tfm_ns_interface_init	0	static

@@ -1,0 +1,4 @@
+tfm_its_secure_api.c:21:14:psa_its_set	2
+tfm_its_secure_api.c:64:14:psa_its_get	4
+tfm_its_secure_api.c:120:14:psa_its_get_info	2
+tfm_its_secure_api.c:164:14:psa_its_remove	2

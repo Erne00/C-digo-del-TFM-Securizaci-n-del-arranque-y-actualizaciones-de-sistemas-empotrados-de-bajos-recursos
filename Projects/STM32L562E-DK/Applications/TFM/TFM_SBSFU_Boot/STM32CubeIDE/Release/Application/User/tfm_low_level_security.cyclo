@@ -1,0 +1,5 @@
+tfm_low_level_security.c:1072:13:enable_hdp_protection	3
+tfm_low_level_security.c:94:6:TFM_LL_SECU_UpdateLoaderRunTimeProtections	1
+tfm_low_level_security.c:115:6:TFM_LL_SECU_ApplyRunTimeProtections	14
+tfm_low_level_security.c:146:6:TFM_LL_SECU_UpdateRunTimeProtections	3
+tfm_low_level_security.c:173:6:TFM_LL_SECU_CheckStaticProtections	31

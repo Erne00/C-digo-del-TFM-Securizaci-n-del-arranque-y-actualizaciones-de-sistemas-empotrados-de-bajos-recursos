@@ -1,0 +1,5 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/interface/src/tfm_psa_ns_api.c:14:10:psa_framework_version	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/interface/src/tfm_psa_ns_api.c:24:10:psa_version	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/interface/src/tfm_psa_ns_api.c:34:14:psa_connect	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/interface/src/tfm_psa_ns_api.c:44:14:psa_call	32	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/interface/src/tfm_psa_ns_api.c:71:6:psa_close	16	static

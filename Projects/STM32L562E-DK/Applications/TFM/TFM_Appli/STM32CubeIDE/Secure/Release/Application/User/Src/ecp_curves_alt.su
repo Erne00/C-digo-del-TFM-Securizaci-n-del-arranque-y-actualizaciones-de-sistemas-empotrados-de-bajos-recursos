@@ -1,0 +1,8 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/ecp_curves_alt.c:1351:12:ecp_mod_p448	168	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/ecp_curves_alt.c:1294:12:ecp_mod_p255	72	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/ecp_curves_alt.c:593:12:ecp_group_load	32	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/ecp_curves_alt.c:1412:19:ecp_mod_koblitz.constprop	112	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/ecp_curves_alt.c:1486:12:ecp_mod_p192k1	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/ecp_curves_alt.c:1500:12:ecp_mod_p224k1	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/ecp_curves_alt.c:1519:12:ecp_mod_p256k1	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/ecp_curves_alt.c:813:5:mbedtls_ecp_group_load	72	static

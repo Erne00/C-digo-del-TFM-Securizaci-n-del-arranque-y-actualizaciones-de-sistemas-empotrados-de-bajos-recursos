@@ -1,0 +1,4 @@
+tfm_its_ipc_api.c:16:14:psa_its_set	2
+tfm_its_ipc_api.c:46:14:psa_its_get	4
+tfm_its_ipc_api.c:87:14:psa_its_get_info	2
+tfm_its_ipc_api.c:118:14:psa_its_remove	2

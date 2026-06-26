@@ -1,0 +1,8 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/tfm_app.c:303:13:tfm_sst_set_uid	64	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/tfm_app.c:336:13:tfm_sst_read_uid	112	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/tfm_app.c:280:13:tfm_app_print_menu	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/tfm_app.c:360:13:tfm_its_set_uid	64	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/tfm_app.c:393:13:tfm_its_read_uid	112	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/tfm_app.c:413:6:dump_eat_token	40	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/tfm_app.c:439:13:tfm_eat_test_circuit_sig.constprop	712	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/tfm_app.c:94:6:tfm_app_menu	56	static

@@ -1,0 +1,10 @@
+psa_service.c:18:14:psa_wait	1
+psa_service.c:28:14:psa_get	1
+psa_service.c:36:6:psa_set_rhandle	1
+psa_service.c:44:8:psa_read	1
+psa_service.c:54:8:psa_skip	1
+psa_service.c:62:6:psa_write	1
+psa_service.c:71:6:psa_reply	1
+psa_service.c:79:6:psa_notify	1
+psa_service.c:87:6:psa_clear	1
+psa_service.c:95:6:psa_eoi	1

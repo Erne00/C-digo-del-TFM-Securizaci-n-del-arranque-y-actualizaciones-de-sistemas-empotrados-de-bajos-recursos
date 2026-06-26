@@ -1,0 +1,5 @@
+flash_if.c:90:17:GetPage	3
+flash_if.c:112:17:GetBank	2
+flash_if.c:215:26:FLASH_If_Init	3
+flash_if.c:255:19:FLASH_If_Erase_Size	9
+flash_if.c:371:19:FLASH_If_Write	6

@@ -1,0 +1,1 @@
+py "C:\STM32CubeL5_package\STM32Cube_FW_L5_V1.5.0\Projects\STM32L562E-DK\Applications\TFM\TFM_Appli\host_tools\ble_fw_loader.py" --image secure --file "C:\STM32CubeL5_package\STM32Cube_FW_L5_V1.5.0\Projects\STM32L562E-DK\Applications\TFM\TFM_Appli\Binary\tfm_s_sign.bin"

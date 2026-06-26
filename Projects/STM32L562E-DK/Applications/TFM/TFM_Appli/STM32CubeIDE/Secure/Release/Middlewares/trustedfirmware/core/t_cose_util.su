@@ -1,0 +1,2 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/t_cose/src/t_cose_util.c:31:9:hash_alg_id_from_sig_alg_id	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/t_cose/src/t_cose_util.c:88:19:create_tbs_hash	272	static

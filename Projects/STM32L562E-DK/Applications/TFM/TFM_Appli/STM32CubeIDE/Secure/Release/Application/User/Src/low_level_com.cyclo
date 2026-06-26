@@ -1,0 +1,14 @@
+low_level_com.c:61:27:ARM_USART_GetVersion	1
+low_level_com.c:66:31:ARM_USART_GetCapabilities	1
+low_level_com.c:125:16:ARM_USART0_Uninitialize	1
+low_level_com.c:131:16:ARM_USART0_PowerControl	1
+low_level_com.c:158:16:ARM_USART0_Transfer	1
+low_level_com.c:168:17:ARM_USART0_GetTxCount	1
+low_level_com.c:177:16:ARM_USART0_Control	1
+low_level_com.c:182:25:ARM_USART0_GetStatus	1
+low_level_com.c:194:31:ARM_USART0_GetModemStatus	1
+low_level_com.c:147:16:ARM_USART0_Receive	3
+low_level_com.c:136:16:ARM_USART0_Send	3
+low_level_com.c:85:16:ARM_USART0_Initialize	1
+low_level_com.c:188:16:ARM_USART0_SetModemControl	1
+low_level_com.c:173:17:ARM_USART0_GetRxCount	1

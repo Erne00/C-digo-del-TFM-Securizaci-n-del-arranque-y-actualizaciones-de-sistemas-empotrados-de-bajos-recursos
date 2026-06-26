@@ -1,0 +1,11 @@
+aes_alt.c:69:12:aes_set_key	6
+aes_alt.c:137:6:mbedtls_aes_init	1
+aes_alt.c:145:6:mbedtls_aes_free	3
+aes_alt.c:176:5:mbedtls_aes_setkey_enc	1
+aes_alt.c:185:5:mbedtls_aes_setkey_dec	1
+aes_alt.c:765:5:mbedtls_internal_aes_encrypt	1
+aes_alt.c:777:5:mbedtls_internal_aes_decrypt	1
+aes_alt.c:271:5:mbedtls_aes_crypt_ecb	6
+aes_alt.c:722:5:mbedtls_aes_crypt_ctr	6
+aes_alt.c:788:6:mbedtls_aes_encrypt	1
+aes_alt.c:795:6:mbedtls_aes_decrypt	1

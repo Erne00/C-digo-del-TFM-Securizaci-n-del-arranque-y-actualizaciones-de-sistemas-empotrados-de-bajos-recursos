@@ -1,0 +1,11 @@
+ecdsa.c:408:12:ecdsa_sign_det_restartable.constprop	9
+ecdsa.c:474:5:mbedtls_ecdsa_sign_det	1
+ecdsa.c:666:5:mbedtls_ecdsa_write_signature_restartable	6
+ecdsa.c:714:5:mbedtls_ecdsa_write_signature	1
+ecdsa.c:731:5:mbedtls_ecdsa_write_signature_det	1
+ecdsa.c:762:5:mbedtls_ecdsa_read_signature_restartable	6
+ecdsa.c:748:5:mbedtls_ecdsa_read_signature	1
+ecdsa.c:826:5:mbedtls_ecdsa_genkey	2
+ecdsa.c:864:6:mbedtls_ecdsa_init	1
+ecdsa.c:874:6:mbedtls_ecdsa_free	2
+ecdsa.c:845:5:mbedtls_ecdsa_from_keypair	4

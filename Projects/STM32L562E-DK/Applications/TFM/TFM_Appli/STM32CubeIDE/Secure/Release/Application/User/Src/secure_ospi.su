@@ -1,0 +1,9 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/secure_ospi.c:59:13:ospi_wait_clear	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/secure_ospi.c:114:13:ospi_restore_mm	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/secure_ospi.c:69:13:ospi_abort_mm	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/secure_ospi.c:127:12:ospi_write_enable	88	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/secure_ospi.c:187:12:ospi_wait_ready	104	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/secure_ospi.c:251:6:SEC_OSPI_Init	16	static,ignoring_inline_asm
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/secure_ospi.c:294:5:SEC_OSPI_EraseSector	96	static,ignoring_inline_asm
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/secure_ospi.c:341:5:SEC_OSPI_Program	112	static,ignoring_inline_asm
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/secure_ospi.c:370:6:SEC_OSPI_ReadMM	0	static

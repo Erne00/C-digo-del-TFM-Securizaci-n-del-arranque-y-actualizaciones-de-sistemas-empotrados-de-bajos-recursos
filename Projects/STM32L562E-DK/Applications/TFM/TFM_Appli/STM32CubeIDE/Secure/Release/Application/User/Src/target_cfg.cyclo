@@ -1,0 +1,16 @@
+core_cm33.h:2300:26:NVIC_ClearTargetState.isra	1
+target_cfg.c:69:21:enable_fault_handlers	1
+target_cfg.c:82:6:nvic_interrupt_target_state_cfg	2
+target_cfg.c:103:6:system_reset_cfg	1
+target_cfg.c:110:6:nvic_interrupt_enable	1
+target_cfg.c:116:6:enable_ns_clk_config	1
+target_cfg.c:123:6:pinmux_conf_init_ns	1
+target_cfg.c:149:6:pinmux_conf_secure	1
+target_cfg.c:169:6:sau_and_idau_cfg	1
+target_cfg.c:228:7:unsecure_sram1	11
+target_cfg.c:271:7:unsecure_sram2	11
+target_cfg.c:314:7:lock_sram_config	3
+target_cfg.c:340:6:mpc_init_cfg	1
+target_cfg.c:399:6:ppc_init_cfg	1
+target_cfg.c:416:6:ppc_clear_irq	1
+target_cfg.c:422:6:tfm_spm_hal_init_debug	1

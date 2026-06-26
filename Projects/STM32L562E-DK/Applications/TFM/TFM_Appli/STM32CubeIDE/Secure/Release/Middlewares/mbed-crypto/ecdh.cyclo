@@ -1,0 +1,11 @@
+ecdh.c:94:5:mbedtls_ecdh_gen_public	2
+ecdh.c:142:5:mbedtls_ecdh_compute_shared	3
+ecdh.c:172:6:mbedtls_ecdh_init	1
+ecdh.c:209:5:mbedtls_ecdh_setup	1
+ecdh.c:256:6:mbedtls_ecdh_free	3
+ecdh.c:340:5:mbedtls_ecdh_make_params	6
+ecdh.c:389:5:mbedtls_ecdh_read_params	4
+ecdh.c:445:5:mbedtls_ecdh_get_params	8
+ecdh.c:526:5:mbedtls_ecdh_make_public	4
+ecdh.c:577:5:mbedtls_ecdh_read_public	3
+ecdh.c:650:5:mbedtls_ecdh_calc_secret	6

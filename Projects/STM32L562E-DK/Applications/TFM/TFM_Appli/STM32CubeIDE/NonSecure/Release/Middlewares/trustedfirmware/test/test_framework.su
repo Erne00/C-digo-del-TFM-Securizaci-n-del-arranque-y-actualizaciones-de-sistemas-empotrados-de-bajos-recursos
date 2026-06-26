@@ -1,0 +1,5 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/framework/test_framework.c:32:13:print_error	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/framework/test_framework.c:38:13:test_err_to_str	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/framework/test_framework.c:57:23:set_testsuite	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/framework/test_framework.c:73:6:set_test_failed	4	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/framework/test_framework.c:87:23:run_testsuite	32	static

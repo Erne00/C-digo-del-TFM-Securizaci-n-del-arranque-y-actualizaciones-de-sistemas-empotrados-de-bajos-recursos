@@ -1,0 +1,4 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Drivers/STM32L5xx_HAL_Driver/Src/stm32l5xx_hal_cryp_ex.c:98:19:HAL_CRYPEx_AESGCM_GenerateAuthTAG	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Drivers/STM32L5xx_HAL_Driver/Src/stm32l5xx_hal_cryp_ex.c:219:19:HAL_CRYPEx_AESCCM_GenerateAuthTAG	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Drivers/STM32L5xx_HAL_Driver/Src/stm32l5xx_hal_cryp_ex.c:340:7:HAL_CRYPEx_EnableAutoKeyDerivation	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Drivers/STM32L5xx_HAL_Driver/Src/stm32l5xx_hal_cryp_ex.c:356:7:HAL_CRYPEx_DisableAutoKeyDerivation	0	static

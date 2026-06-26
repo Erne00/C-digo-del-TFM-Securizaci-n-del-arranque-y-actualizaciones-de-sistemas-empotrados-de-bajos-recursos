@@ -1,0 +1,7 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pkwrite.c:114:12:pk_write_ec_pubkey	168	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pkwrite.c:142:12:pk_write_ec_param.isra	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pkwrite.c:159:5:mbedtls_pk_write_pubkey	56	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pkwrite.c:208:5:mbedtls_pk_write_pubkey_der	64	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pkwrite.c:295:5:mbedtls_pk_write_key_der	72	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pkwrite.c:539:5:mbedtls_pk_write_pubkey_pem	2128	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pkwrite.c:564:5:mbedtls_pk_write_key_pem	5728	static

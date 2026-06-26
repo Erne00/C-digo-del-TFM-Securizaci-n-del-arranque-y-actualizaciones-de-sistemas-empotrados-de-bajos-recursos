@@ -1,0 +1,2 @@
+secure_adc.c:35:19:SEC_ADC_Init	3
+secure_adc.c:105:19:SEC_ADC_Read	5

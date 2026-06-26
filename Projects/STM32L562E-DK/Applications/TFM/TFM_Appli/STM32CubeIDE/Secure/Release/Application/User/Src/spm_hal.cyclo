@@ -1,0 +1,16 @@
+spm_hal.c:29:21:tfm_spm_hal_init_isolation_hw	1
+spm_hal.c:38:6:tfm_spm_hal_configure_default_isolation	2
+spm_hal.c:379:21:tfm_spm_hal_setup_isolation_hw	1
+spm_hal.c:407:10:tfm_spm_hal_get_ns_VTOR	1
+spm_hal.c:412:10:tfm_spm_hal_get_ns_MSP	1
+spm_hal.c:417:10:tfm_spm_hal_get_ns_entry_point	1
+spm_hal.c:433:6:tfm_spm_hal_set_ns_mpu	1
+spm_hal.c:500:21:tfm_spm_hal_set_secure_irq_priority	2
+spm_hal.c:508:6:tfm_spm_hal_clear_pending_irq	2
+spm_hal.c:513:6:tfm_spm_hal_enable_irq	2
+spm_hal.c:518:6:tfm_spm_hal_disable_irq	2
+spm_hal.c:523:25:tfm_spm_hal_set_irq_target_state	4
+spm_hal.c:548:21:tfm_spm_hal_enable_fault_handlers	1
+spm_hal.c:553:21:tfm_spm_hal_system_reset_cfg	1
+spm_hal.c:559:21:tfm_spm_hal_nvic_interrupt_target_state_cfg	1
+spm_hal.c:576:21:tfm_spm_hal_nvic_interrupt_enable	1

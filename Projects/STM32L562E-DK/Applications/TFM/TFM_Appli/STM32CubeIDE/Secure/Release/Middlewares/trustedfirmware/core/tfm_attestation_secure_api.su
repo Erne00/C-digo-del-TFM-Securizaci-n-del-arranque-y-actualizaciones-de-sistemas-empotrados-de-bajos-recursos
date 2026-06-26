@@ -1,0 +1,2 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/initial_attestation/tfm_attestation_secure_api.c:22:1:psa_initial_attest_get_token	40	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/initial_attestation/tfm_attestation_secure_api.c:65:1:psa_initial_attest_get_token_size	48	static

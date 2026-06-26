@@ -1,0 +1,7 @@
+tfm_sst_ipc_api.c:16:17:psa_ps_set	3
+tfm_sst_ipc_api.c:52:17:psa_ps_get	3
+tfm_sst_ipc_api.c:88:17:psa_ps_get_info	3
+tfm_sst_ipc_api.c:120:17:psa_ps_remove	3
+tfm_sst_ipc_api.c:151:17:psa_ps_create	1
+tfm_sst_ipc_api.c:161:17:psa_ps_set_extended	1
+tfm_sst_ipc_api.c:172:10:psa_ps_get_support	2

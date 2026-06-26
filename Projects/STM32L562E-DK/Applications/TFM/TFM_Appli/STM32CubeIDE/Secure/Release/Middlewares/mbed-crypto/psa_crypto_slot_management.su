@@ -1,0 +1,9 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/psa_crypto_slot_management.c:110:21:psa_internal_allocate_key_slot	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/psa_crypto_slot_management.c:59:14:psa_get_key_slot	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/psa_crypto_slot_management.c:134:21:psa_internal_release_key_slot	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/psa_crypto_slot_management.c:82:14:psa_initialize_key_slots	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/psa_crypto_slot_management.c:91:6:psa_wipe_all_key_slots	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/psa_crypto_slot_management.c:146:14:mbedcrypto__psa_allocate_key	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/psa_crypto_slot_management.c:267:14:mbedcrypto__psa_open_key	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/psa_crypto_slot_management.c:274:14:mbedcrypto__psa_create_key	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/psa_crypto_slot_management.c:290:14:mbedcrypto__psa_close_key	0	static

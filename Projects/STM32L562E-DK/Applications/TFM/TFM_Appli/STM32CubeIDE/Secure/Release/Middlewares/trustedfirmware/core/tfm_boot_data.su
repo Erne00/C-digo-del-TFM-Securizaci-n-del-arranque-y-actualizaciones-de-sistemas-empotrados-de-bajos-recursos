@@ -1,0 +1,4 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_boot_data.c:85:16:tfm_core_check_boot_data_access_policy	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_boot_data.c:123:6:tfm_core_validate_boot_data	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_boot_data.c:134:6:tfm_core_get_boot_value_handler	32	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_boot_data.c:223:6:tfm_core_get_boot_data_handler	48	static

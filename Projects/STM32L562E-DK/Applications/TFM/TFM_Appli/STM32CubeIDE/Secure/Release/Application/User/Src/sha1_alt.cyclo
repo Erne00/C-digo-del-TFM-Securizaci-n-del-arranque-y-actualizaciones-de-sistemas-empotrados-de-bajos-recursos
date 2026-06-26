@@ -1,0 +1,7 @@
+sha1_alt.c:61:6:mbedtls_sha1_init	2
+sha1_alt.c:71:6:mbedtls_sha1_free	3
+sha1_alt.c:80:6:mbedtls_sha1_clone	1
+sha1_alt.c:89:5:mbedtls_sha1_starts_ret	3
+sha1_alt.c:110:5:mbedtls_internal_sha1_process	2
+sha1_alt.c:129:5:mbedtls_sha1_update_ret	6
+sha1_alt.c:180:5:mbedtls_sha1_finish_ret	2

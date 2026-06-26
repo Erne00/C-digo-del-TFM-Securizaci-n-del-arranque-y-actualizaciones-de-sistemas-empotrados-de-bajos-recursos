@@ -1,0 +1,4 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/tfm_its_secure_api.c:21:14:psa_its_set	56	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/tfm_its_secure_api.c:64:14:psa_its_get	64	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/tfm_its_secure_api.c:120:14:psa_its_get_info	48	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/internal_trusted_storage/tfm_its_secure_api.c:164:14:psa_its_remove	40	static

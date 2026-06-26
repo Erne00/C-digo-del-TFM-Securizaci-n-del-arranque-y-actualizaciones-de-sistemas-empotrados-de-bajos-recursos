@@ -1,0 +1,12 @@
+low_level_ospi_flash.c:208:27:Ospi_Flash_GetVersion	1
+low_level_ospi_flash.c:213:31:Ospi_Flash_GetCapabilities	1
+low_level_ospi_flash.c:251:16:Ospi_Flash_PowerControl	2
+low_level_ospi_flash.c:453:16:Ospi_Flash_EraseChip	1
+low_level_ospi_flash.c:458:25:Ospi_Flash_GetStatus	1
+low_level_ospi_flash.c:463:24:Ospi_Flash_GetInfo	1
+low_level_ospi_flash.c:266:16:Ospi_Flash_ReadData	12
+low_level_ospi_flash.c:239:16:Ospi_Flash_Uninitialize	1
+low_level_ospi_flash.c:218:16:Ospi_Flash_Initialize	1
+low_level_ospi_flash.c:363:16:Ospi_Flash_ProgramData	7
+low_level_ospi_flash.c:406:16:Ospi_Flash_EraseSector	8
+low_level_ospi_flash.c:488:9:Ospi_Flash_Config_Exe	2

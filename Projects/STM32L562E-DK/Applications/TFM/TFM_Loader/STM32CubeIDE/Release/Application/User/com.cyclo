@@ -1,0 +1,9 @@
+com.c:66:20:COM_Init	1
+com.c:99:20:COM_DeInit	1
+com.c:113:6:HAL_UART_MspInit	2
+com.c:151:6:HAL_UART_MspDeInit	2
+com.c:178:19:COM_Transmit	1
+com.c:189:19:COM_Receive	1
+com.c:199:19:COM_Flush	1
+com.c:227:26:Ymodem_HeaderPktRxCpltCallback	1
+com.c:242:26:Ymodem_DataPktRxCpltCallback	1

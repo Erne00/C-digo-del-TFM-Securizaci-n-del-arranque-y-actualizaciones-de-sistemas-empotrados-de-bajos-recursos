@@ -1,0 +1,6 @@
+flash_map.c:75:5:flash_area_open	6
+flash_map.c:94:6:flash_area_close	1
+flash_map.c:99:5:flash_area_read	1
+flash_map.c:106:5:flash_area_write	1
+flash_map.c:113:5:flash_area_erase	4
+flash_map.c:141:10:flash_area_align	1

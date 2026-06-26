@@ -1,0 +1,5 @@
+tfm_internal_trusted_storage.c:32:14:tfm_its_init	3
+tfm_internal_trusted_storage.c:66:14:tfm_its_set	7
+tfm_internal_trusted_storage.c:118:14:tfm_its_get	5
+tfm_internal_trusted_storage.c:162:14:tfm_its_get_info	3
+tfm_internal_trusted_storage.c:189:14:tfm_its_remove	4

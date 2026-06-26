@@ -1,0 +1,2 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mcuboot/boot/bootutil/src/image_validate.c:234:1:bootutil_get_img_security_cnt	56	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mcuboot/boot/bootutil/src/image_validate.c:289:1:bootutil_img_validate	800	static

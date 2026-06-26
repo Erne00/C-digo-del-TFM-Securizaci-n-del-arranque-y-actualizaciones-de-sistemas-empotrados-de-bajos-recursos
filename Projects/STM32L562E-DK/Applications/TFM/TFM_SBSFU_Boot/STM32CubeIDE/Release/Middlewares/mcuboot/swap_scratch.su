@@ -1,0 +1,5 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mcuboot/boot/bootutil/src/swap_scratch.c:50:1:boot_read_image_header	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mcuboot/boot/bootutil/src/swap_scratch.c:89:1:swap_read_status_bytes	48	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mcuboot/boot/bootutil/src/swap_scratch.c:157:1:boot_status_internal_off	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mcuboot/boot/bootutil/src/swap_scratch.c:174:1:boot_slots_compatible	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mcuboot/boot/bootutil/src/swap_scratch.c:362:1:swap_status_source	48	static

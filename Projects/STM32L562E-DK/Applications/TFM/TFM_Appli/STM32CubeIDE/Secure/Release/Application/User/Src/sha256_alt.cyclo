@@ -1,0 +1,7 @@
+sha256_alt.c:61:6:mbedtls_sha256_init	2
+sha256_alt.c:71:6:mbedtls_sha256_free	3
+sha256_alt.c:80:6:mbedtls_sha256_clone	1
+sha256_alt.c:89:5:mbedtls_sha256_starts_ret	3
+sha256_alt.c:113:5:mbedtls_internal_sha256_process	4
+sha256_alt.c:137:5:mbedtls_sha256_update_ret	10
+sha256_alt.c:207:5:mbedtls_sha256_finish_ret	4

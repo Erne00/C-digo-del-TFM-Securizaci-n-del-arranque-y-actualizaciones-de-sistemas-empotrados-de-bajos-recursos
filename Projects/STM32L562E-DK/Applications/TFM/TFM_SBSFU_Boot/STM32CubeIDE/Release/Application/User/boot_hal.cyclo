@@ -1,0 +1,16 @@
+boot_hal.c:209:29:boot_jump_to_ns_image	1
+boot_hal.c:152:6:execute_loader	0
+boot_hal.c:354:6:boot_clear_bl2_ram_area	2
+boot_hal.c:386:7:boot_clean_ns_ram_area	3
+boot_hal.c:442:5:otfdec_write_key	3
+boot_hal.c:473:5:otfdec_is_key_valid	2
+boot_hal.c:420:5:otfdec_invalidate_key	2
+boot_hal.c:494:5:otfdec_read_key	1
+boot_hal.c:509:9:otfdec_config	6
+boot_hal.c:625:19:HAL_InitTick	1
+boot_hal.c:641:10:HAL_GetTick	3
+boot_hal.c:793:6:Error_Handler	1
+boot_hal.c:107:6:boot_platform_noimage	1
+boot_hal.c:252:6:jumper	6
+boot_hal.c:596:6:icache_init	2
+boot_hal.c:682:9:boot_platform_init	5

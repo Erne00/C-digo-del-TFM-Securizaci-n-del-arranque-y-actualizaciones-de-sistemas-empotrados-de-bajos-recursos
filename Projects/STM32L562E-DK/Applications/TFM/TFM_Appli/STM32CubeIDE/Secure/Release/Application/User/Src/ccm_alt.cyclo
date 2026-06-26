@@ -1,0 +1,8 @@
+ccm_alt.c:166:12:ccm_auth_crypt	17
+ccm_alt.c:79:6:mbedtls_ccm_init	1
+ccm_alt.c:86:5:mbedtls_ccm_setkey	6
+ccm_alt.c:152:6:mbedtls_ccm_free	2
+ccm_alt.c:369:5:mbedtls_ccm_star_encrypt_and_tag	1
+ccm_alt.c:385:5:mbedtls_ccm_encrypt_and_tag	2
+ccm_alt.c:407:5:mbedtls_ccm_star_auth_decrypt	4
+ccm_alt.c:445:5:mbedtls_ccm_auth_decrypt	2

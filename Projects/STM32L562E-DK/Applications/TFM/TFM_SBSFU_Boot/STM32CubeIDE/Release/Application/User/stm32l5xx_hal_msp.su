@@ -1,0 +1,2 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_SBSFU_Boot/Src/stm32l5xx_hal_msp.c:48:6:HAL_RTC_MspInit	240	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_SBSFU_Boot/Src/stm32l5xx_hal_msp.c:123:6:HAL_RTC_MspDeInit	0	static

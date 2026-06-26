@@ -1,0 +1,3 @@
+secure_button.c:30:6:SEC_BUTTON_Init	1
+secure_button.c:60:6:EXTI13_IRQHandler	1
+secure_button.c:68:6:HAL_GPIO_EXTI_Rising_Callback	3

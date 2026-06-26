@@ -1,0 +1,4 @@
+tfm_attestation_req_mngr.c:64:30:psa_attest_get_token_size	5
+tfm_attestation_req_mngr.c:24:30:psa_attest_get_token	4
+tfm_attestation_req_mngr.c:110:13:attest_signal_handle	4
+tfm_attestation_req_mngr.c:133:23:attest_partition_init	4

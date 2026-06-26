@@ -1,0 +1,8 @@
+ecp_curves_alt.c:1351:12:ecp_mod_p448	8
+ecp_curves_alt.c:1294:12:ecp_mod_p255	7
+ecp_curves_alt.c:593:12:ecp_group_load	9
+ecp_curves_alt.c:1412:19:ecp_mod_koblitz.constprop	5
+ecp_curves_alt.c:1486:12:ecp_mod_p192k1	1
+ecp_curves_alt.c:1500:12:ecp_mod_p224k1	1
+ecp_curves_alt.c:1519:12:ecp_mod_p256k1	1
+ecp_curves_alt.c:813:5:mbedtls_ecp_group_load	34

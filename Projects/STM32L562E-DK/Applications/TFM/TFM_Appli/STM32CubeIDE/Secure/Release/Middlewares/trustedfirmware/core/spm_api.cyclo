@@ -1,0 +1,5 @@
+spm_api.c:30:10:get_partition_idx	4
+spm_api.c:47:16:tfm_spm_db_init	2
+spm_api.c:80:10:tfm_spm_partition_get_partition_id	1
+spm_api.c:86:10:tfm_spm_partition_get_flags	1
+spm_api.c:93:6:tfm_spm_partition_change_privilege	1

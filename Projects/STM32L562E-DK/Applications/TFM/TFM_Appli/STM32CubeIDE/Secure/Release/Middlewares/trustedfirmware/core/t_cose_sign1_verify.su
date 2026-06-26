@@ -1,0 +1,2 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/t_cose/src/t_cose_sign1_verify.c:136:5:parse_unprotected_headers	104	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/t_cose/src/t_cose_sign1_verify.c:160:19:t_cose_sign1_verify	432	static

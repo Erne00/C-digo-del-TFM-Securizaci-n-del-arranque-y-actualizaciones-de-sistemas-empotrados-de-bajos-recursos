@@ -1,0 +1,9 @@
+UsefulBuf.c:64:12:UsefulBuf_CopyOffset	3
+UsefulBuf.c:80:5:UsefulBuf_Compare	3
+UsefulBuf.c:97:8:UsefulBuf_IsValue	5
+UsefulBuf.c:120:8:UsefulBuf_FindBytes	4
+UsefulBuf.c:141:6:UsefulOutBuf_Init	1
+UsefulBuf.c:199:6:UsefulOutBuf_InsertUsefulBuf	9
+UsefulBuf.c:294:12:UsefulOutBuf_OutUBuf	3
+UsefulBuf.c:314:12:UsefulOutBuf_CopyOut	2
+UsefulBuf.c:333:14:UsefulInputBuf_GetBytes	5

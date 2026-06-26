@@ -1,0 +1,15 @@
+UsefulBuf.h:2004:24:UsefulInputBuf_GetUint32	2
+qcbor_decode.c:290:19:TagMapper_Lookup	8
+UsefulBuf.h:1705:20:UsefulOutBuf_InsertUint32	1
+qcbor_decode.c:1316:19:MemPool_Pack	1
+qcbor_decode.c:1337:18:MemPool_Function	9
+qcbor_decode.c:748:19:GetNext_Item	27
+qcbor_decode.c:927:19:GetNext_TaggedItem	29
+qcbor_decode.c:354:6:QCBORDecode_Init	1
+qcbor_decode.c:368:6:QCBORDecode_SetUpAllocator	1
+qcbor_decode.c:382:6:QCBORDecode_SetCallerConfiguredTagList	1
+qcbor_decode.c:1079:12:QCBORDecode_GetNextWithTags	31
+qcbor_decode.c:1161:12:QCBORDecode_GetNext	1
+qcbor_decode.c:1205:5:QCBORDecode_IsTagged	2
+qcbor_decode.c:1224:12:QCBORDecode_Finish	4
+qcbor_decode.c:1424:12:QCBORDecode_SetMemPool	2

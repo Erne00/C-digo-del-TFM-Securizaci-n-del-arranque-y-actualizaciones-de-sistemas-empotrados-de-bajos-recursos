@@ -1,0 +1,6 @@
+encrypted.c:393:1:boot_enc_set_key	2
+encrypted.c:440:1:boot_enc_decrypt	17
+encrypted.c:674:1:boot_enc_load	7
+encrypted.c:728:1:boot_enc_valid	2
+encrypted.c:744:1:boot_encrypt	7
+encrypted.c:795:1:boot_enc_zeroize	1

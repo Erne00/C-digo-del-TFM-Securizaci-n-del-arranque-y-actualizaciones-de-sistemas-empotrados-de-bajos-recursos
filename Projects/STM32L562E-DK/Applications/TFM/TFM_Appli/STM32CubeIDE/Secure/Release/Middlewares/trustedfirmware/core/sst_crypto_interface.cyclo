@@ -1,0 +1,10 @@
+sst_crypto_interface.c:31:17:sst_crypto_init	1
+sst_crypto_interface.c:39:17:sst_crypto_getkey	1
+sst_crypto_interface.c:59:17:sst_crypto_setkey	4
+sst_crypto_interface.c:85:17:sst_crypto_destroykey	1
+sst_crypto_interface.c:98:6:sst_crypto_set_iv	1
+sst_crypto_interface.c:103:6:sst_crypto_get_iv	2
+sst_crypto_interface.c:145:17:sst_crypto_encrypt_and_tag	3
+sst_crypto_interface.c:172:17:sst_crypto_auth_and_decrypt	2
+sst_crypto_interface.c:199:17:sst_crypto_generate_auth_tag	2
+sst_crypto_interface.c:218:17:sst_crypto_authenticate	1

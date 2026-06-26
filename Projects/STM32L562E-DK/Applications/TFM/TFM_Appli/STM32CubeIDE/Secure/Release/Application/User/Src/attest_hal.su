@@ -1,0 +1,3 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/attest_hal.c:17:31:tfm_attest_hal_get_security_lifecycle	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/attest_hal.c:23:1:tfm_attest_hal_get_verification_service	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/attest_hal.c:31:1:tfm_attest_hal_get_profile_definition	0	static

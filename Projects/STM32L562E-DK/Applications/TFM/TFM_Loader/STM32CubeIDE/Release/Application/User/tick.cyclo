@@ -1,0 +1,2 @@
+tick.c:27:19:HAL_InitTick	1
+tick.c:44:10:HAL_GetTick	3

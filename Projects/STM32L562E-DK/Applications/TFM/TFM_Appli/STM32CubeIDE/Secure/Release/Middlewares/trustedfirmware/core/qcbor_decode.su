@@ -1,0 +1,15 @@
+../../../../../../../../Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/inc/UsefulBuf.h:2004:24:UsefulInputBuf_GetUint32	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:290:19:TagMapper_Lookup	20	static
+../../../../../../../../Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/inc/UsefulBuf.h:1705:20:UsefulOutBuf_InsertUint32	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:1316:19:MemPool_Pack	32	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:1337:18:MemPool_Function	48	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:748:19:GetNext_Item	88	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:927:19:GetNext_TaggedItem	128	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:354:6:QCBORDecode_Init	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:368:6:QCBORDecode_SetUpAllocator	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:382:6:QCBORDecode_SetCallerConfiguredTagList	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:1079:12:QCBORDecode_GetNextWithTags	80	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:1161:12:QCBORDecode_GetNext	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:1205:5:QCBORDecode_IsTagged	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:1224:12:QCBORDecode_Finish	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_decode.c:1424:12:QCBORDecode_SetMemPool	24	static

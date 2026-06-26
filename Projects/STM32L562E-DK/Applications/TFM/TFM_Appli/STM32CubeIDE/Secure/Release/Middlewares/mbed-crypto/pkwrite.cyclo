@@ -1,0 +1,7 @@
+pkwrite.c:114:12:pk_write_ec_pubkey	4
+pkwrite.c:142:12:pk_write_ec_param.isra	2
+pkwrite.c:159:5:mbedtls_pk_write_pubkey	10
+pkwrite.c:208:5:mbedtls_pk_write_pubkey_der	12
+pkwrite.c:295:5:mbedtls_pk_write_key_der	37
+pkwrite.c:539:5:mbedtls_pk_write_pubkey_pem	2
+pkwrite.c:564:5:mbedtls_pk_write_key_pem	4

@@ -1,0 +1,14 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:267:13:InsertEncodedTypeAndNumber	56	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:344:20:AppendEncodedTypeAndNumber	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:117:26:Nesting_Increment.isra	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:212:6:QCBOREncode_Init	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:362:6:QCBOREncode_AddUInt64	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:374:6:QCBOREncode_AddInt64	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:415:6:QCBOREncode_AddBuffer	32	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:441:6:QCBOREncode_AddTag	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:453:6:QCBOREncode_AddType7	32	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:475:6:QCBOREncode_AddDouble	32	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:489:6:QCBOREncode_OpenMapOrArray	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:522:6:QCBOREncode_CloseMapOrArray	48	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:577:12:QCBOREncode_Finish	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/qcbor_encode.c:611:12:QCBOREncode_FinishGetSize	16	static

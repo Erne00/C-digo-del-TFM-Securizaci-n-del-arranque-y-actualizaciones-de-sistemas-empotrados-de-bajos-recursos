@@ -1,0 +1,7 @@
+crypto_cipher.c:27:14:tfm_crypto_cipher_generate_iv	7
+crypto_cipher.c:77:14:tfm_crypto_cipher_set_iv	7
+crypto_cipher.c:124:14:tfm_crypto_cipher_encrypt_setup	8
+crypto_cipher.c:175:14:tfm_crypto_cipher_decrypt_setup	8
+crypto_cipher.c:226:14:tfm_crypto_cipher_update	7
+crypto_cipher.c:279:14:tfm_crypto_cipher_finish	7
+crypto_cipher.c:331:14:tfm_crypto_cipher_abort	7

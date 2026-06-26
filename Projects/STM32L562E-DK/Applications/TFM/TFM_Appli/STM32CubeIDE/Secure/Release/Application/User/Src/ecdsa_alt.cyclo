@@ -1,0 +1,2 @@
+ecdsa_alt.c:58:5:mbedtls_ecdsa_sign	18
+ecdsa_alt.c:223:5:mbedtls_ecdsa_verify	20

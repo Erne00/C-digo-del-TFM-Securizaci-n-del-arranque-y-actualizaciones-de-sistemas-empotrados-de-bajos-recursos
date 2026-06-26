@@ -1,0 +1,5 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/fw_update_app.c:204:13:FW_UPDATE_PrintWelcome	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/fw_update_app.c:217:26:FW_UPDATE_DownloadNewFirmware.constprop	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/fw_update_app.c:82:6:FW_UPDATE_Run	48	static,ignoring_inline_asm
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/fw_update_app.c:301:19:Ymodem_HeaderPktRxCpltCallback	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/NonSecure/Src/fw_update_app.c:326:19:Ymodem_DataPktRxCpltCallback	24	static

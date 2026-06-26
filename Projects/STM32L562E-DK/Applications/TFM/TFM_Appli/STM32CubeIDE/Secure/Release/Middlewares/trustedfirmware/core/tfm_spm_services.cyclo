@@ -1,0 +1,5 @@
+tfm_spm_services.c:22:6:jump_to_ns_code	1
+tfm_spm_services.c:79:9:tfm_core_get_boot_data	1
+tfm_spm_services.c:89:9:tfm_core_get_boot_value	1
+tfm_spm_services.c:99:6:tfm_enable_irq	1
+tfm_spm_services.c:107:6:tfm_disable_irq	1

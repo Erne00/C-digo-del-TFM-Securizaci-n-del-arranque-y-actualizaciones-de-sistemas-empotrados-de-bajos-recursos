@@ -1,0 +1,9 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_nspm_ipc.c:21:6:tfm_nspm_configure_clients	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_nspm_ipc.c:26:9:tfm_nspm_get_current_client_id	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_nspm_ipc.c:37:10:TZ_InitContextSystem_S	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_nspm_ipc.c:48:15:TZ_AllocModuleContext_S	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_nspm_ipc.c:60:10:TZ_FreeModuleContext_S	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_nspm_ipc.c:71:10:TZ_LoadContext_S	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_nspm_ipc.c:82:10:TZ_StoreContext_S	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_nspm_ipc.c:89:14:tfm_nspm_thread_entry	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/tfm_nspm_ipc.c:104:6:configure_ns_code	8	static,ignoring_inline_asm

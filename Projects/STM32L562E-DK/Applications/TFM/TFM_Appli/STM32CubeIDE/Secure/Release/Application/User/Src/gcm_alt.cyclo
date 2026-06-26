@@ -1,0 +1,8 @@
+gcm_alt.c:59:6:mbedtls_gcm_init	1
+gcm_alt.c:66:5:mbedtls_gcm_setkey	6
+gcm_alt.c:127:5:mbedtls_gcm_starts	6
+gcm_alt.c:208:5:mbedtls_gcm_update	9
+gcm_alt.c:262:5:mbedtls_gcm_finish	5
+gcm_alt.c:300:5:mbedtls_gcm_crypt_and_tag	3
+gcm_alt.c:333:5:mbedtls_gcm_auth_decrypt	4
+gcm_alt.c:376:6:mbedtls_gcm_free	2

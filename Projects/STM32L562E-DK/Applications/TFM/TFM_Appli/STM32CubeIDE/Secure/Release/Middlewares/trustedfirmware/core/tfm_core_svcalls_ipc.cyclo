@@ -1,0 +1,2 @@
+tfm_core_svcalls_ipc.c:17:10:tfm_core_svc_handler	7
+tfm_core_svcalls_ipc.c:58:6:tfm_access_violation_handler	1

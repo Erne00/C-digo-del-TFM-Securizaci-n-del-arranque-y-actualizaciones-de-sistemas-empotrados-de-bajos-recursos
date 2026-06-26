@@ -1,0 +1,9 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/suites/crypto/crypto_tests_common.c:15:6:psa_key_interface_test	88	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/suites/crypto/crypto_tests_common.c:109:6:psa_cipher_test	200	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/suites/crypto/crypto_tests_common.c:324:6:psa_invalid_cipher_test	112	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/suites/crypto/crypto_tests_common.c:425:6:psa_hash_test	32	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/suites/crypto/crypto_tests_common.c:508:6:psa_mac_test	104	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/suites/crypto/crypto_tests_common.c:632:6:psa_aead_test	232	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/suites/crypto/crypto_tests_common.c:763:6:psa_invalid_key_length_test	48	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/suites/crypto/crypto_tests_common.c:803:6:psa_policy_key_interface_test	56	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/test/suites/crypto/crypto_tests_common.c:901:6:psa_policy_invalid_policy_usage_test	80	static

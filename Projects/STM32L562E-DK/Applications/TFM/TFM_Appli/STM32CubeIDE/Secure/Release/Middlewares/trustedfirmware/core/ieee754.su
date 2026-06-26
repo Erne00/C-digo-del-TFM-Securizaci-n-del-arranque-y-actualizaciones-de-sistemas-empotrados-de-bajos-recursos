@@ -1,0 +1,6 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/ieee754.c:167:10:IEEE754_FloatToHalf	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/ieee754.c:233:10:IEEE754_DoubleToHalf	20	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/ieee754.c:300:7:IEEE754_HalfToFloat	12	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/ieee754.c:362:8:IEEE754_HalfToDouble	12	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/ieee754.c:423:15:IEEE754_FloatToSmallest	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/ext/qcbor/src/ieee754.c:459:15:IEEE754_DoubleToSmallestInternal	24	static

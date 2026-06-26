@@ -1,0 +1,6 @@
+tfm_protected_storage.c:12:17:tfm_sst_init	3
+tfm_protected_storage.c:46:17:tfm_sst_set	3
+tfm_protected_storage.c:65:17:tfm_sst_get	2
+tfm_protected_storage.c:79:17:tfm_sst_get_info	2
+tfm_protected_storage.c:91:17:tfm_sst_remove	2
+tfm_protected_storage.c:114:10:tfm_sst_get_support	1

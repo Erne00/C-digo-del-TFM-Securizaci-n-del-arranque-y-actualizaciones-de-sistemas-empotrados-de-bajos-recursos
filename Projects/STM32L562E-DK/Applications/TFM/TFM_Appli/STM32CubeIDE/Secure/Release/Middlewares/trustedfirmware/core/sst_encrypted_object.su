@@ -1,0 +1,3 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/secure_storage/sst_encrypted_object.c:44:24:sst_object_set_encryption_key	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/secure_storage/sst_encrypted_object.c:166:17:sst_encrypted_object_read	56	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/secure_storage/sst_encrypted_object.c:200:17:sst_encrypted_object_write	56	static

@@ -1,0 +1,3 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/ipc/tfm_message_queue.c:11:9:tfm_msg_enqueue	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/ipc/tfm_message_queue.c:29:24:tfm_msg_dequeue	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/core/ipc/tfm_message_queue.c:47:9:tfm_msg_queue_is_empty	0	static

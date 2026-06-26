@@ -1,0 +1,7 @@
+tfm_sst_secure_api.c:17:17:psa_ps_set	3
+tfm_sst_secure_api.c:64:17:psa_ps_get	3
+tfm_sst_secure_api.c:111:17:psa_ps_get_info	3
+tfm_sst_secure_api.c:155:17:psa_ps_remove	3
+tfm_sst_secure_api.c:198:17:psa_ps_create	1
+tfm_sst_secure_api.c:209:17:psa_ps_set_extended	1
+tfm_sst_secure_api.c:221:10:psa_ps_get_support	2

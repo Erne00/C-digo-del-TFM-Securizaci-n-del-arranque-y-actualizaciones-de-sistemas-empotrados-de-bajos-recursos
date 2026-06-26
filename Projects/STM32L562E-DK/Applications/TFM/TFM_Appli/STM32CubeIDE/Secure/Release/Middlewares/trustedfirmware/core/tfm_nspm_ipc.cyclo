@@ -1,0 +1,9 @@
+tfm_nspm_ipc.c:21:6:tfm_nspm_configure_clients	1
+tfm_nspm_ipc.c:26:9:tfm_nspm_get_current_client_id	1
+tfm_nspm_ipc.c:37:10:TZ_InitContextSystem_S	1
+tfm_nspm_ipc.c:48:15:TZ_AllocModuleContext_S	1
+tfm_nspm_ipc.c:60:10:TZ_FreeModuleContext_S	1
+tfm_nspm_ipc.c:71:10:TZ_LoadContext_S	1
+tfm_nspm_ipc.c:82:10:TZ_StoreContext_S	1
+tfm_nspm_ipc.c:89:14:tfm_nspm_thread_entry	1
+tfm_nspm_ipc.c:104:6:configure_ns_code	1

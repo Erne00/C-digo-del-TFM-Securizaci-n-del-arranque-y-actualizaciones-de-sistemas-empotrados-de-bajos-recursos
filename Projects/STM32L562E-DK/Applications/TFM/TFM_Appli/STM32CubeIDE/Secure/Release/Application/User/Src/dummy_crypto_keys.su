@@ -1,0 +1,2 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/dummy_crypto_keys.c:41:21:tfm_plat_get_crypto_huk	48	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/dummy_crypto_keys.c:64:21:tfm_plat_get_initial_attest_key	24	static

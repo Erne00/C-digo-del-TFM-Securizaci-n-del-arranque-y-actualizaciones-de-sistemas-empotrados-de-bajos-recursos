@@ -1,0 +1,3 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/dummy_device_id.c:47:21:tfm_plat_get_instance_id	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/dummy_device_id.c:69:21:tfm_plat_get_implementation_id	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Projects/STM32L562E-DK/Applications/TFM/TFM_Appli/Secure/Src/dummy_device_id.c:90:21:tfm_plat_get_hw_version	0	static

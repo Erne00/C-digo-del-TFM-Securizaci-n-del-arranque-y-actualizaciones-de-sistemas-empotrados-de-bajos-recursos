@@ -1,0 +1,4 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Drivers/STM32L5xx_HAL_Driver/Src/stm32l5xx_hal_rng_ex.c:94:19:HAL_RNGEx_SetConfig	16	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Drivers/STM32L5xx_HAL_Driver/Src/stm32l5xx_hal_rng_ex.c:193:19:HAL_RNGEx_GetConfig	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Drivers/STM32L5xx_HAL_Driver/Src/stm32l5xx_hal_rng_ex.c:242:19:HAL_RNGEx_LockConfig	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Drivers/STM32L5xx_HAL_Driver/Src/stm32l5xx_hal_rng_ex.c:301:19:HAL_RNGEx_RecoverSeedError	0	static

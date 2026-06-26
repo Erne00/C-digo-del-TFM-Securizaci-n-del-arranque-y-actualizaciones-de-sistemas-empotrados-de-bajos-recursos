@@ -1,0 +1,4 @@
+tfm_pools.c:22:9:tfm_pool_init	5
+tfm_pools.c:58:7:tfm_pool_alloc	3
+tfm_pools.c:80:6:tfm_pool_free	1
+tfm_pools.c:90:6:is_valid_chunk_data_in_pool	3

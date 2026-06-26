@@ -1,0 +1,5 @@
+its_flash.c:133:14:its_flash_init	1
+its_flash.c:138:14:its_flash_read	1
+its_flash.c:151:14:its_flash_write	1
+its_flash.c:164:14:its_flash_block_to_block_move	4
+its_flash.c:209:14:its_flash_erase_block	1

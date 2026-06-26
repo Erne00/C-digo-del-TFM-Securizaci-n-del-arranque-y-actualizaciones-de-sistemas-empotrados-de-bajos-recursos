@@ -1,0 +1,3 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/secure_storage/nv_counters/sst_nv_counters.c:10:17:sst_init_nv_counter	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/secure_storage/nv_counters/sst_nv_counters.c:22:17:sst_read_nv_counter	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/secure_fw/services/secure_storage/nv_counters/sst_nv_counters.c:36:17:sst_increment_nv_counter	8	static

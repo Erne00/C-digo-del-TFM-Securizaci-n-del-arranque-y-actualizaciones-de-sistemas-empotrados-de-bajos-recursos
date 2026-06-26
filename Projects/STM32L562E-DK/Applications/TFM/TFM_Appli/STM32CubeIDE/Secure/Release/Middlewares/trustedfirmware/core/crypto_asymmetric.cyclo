@@ -1,0 +1,4 @@
+crypto_asymmetric.c:27:14:tfm_crypto_asymmetric_sign	5
+crypto_asymmetric.c:61:14:tfm_crypto_asymmetric_verify	5
+crypto_asymmetric.c:95:14:tfm_crypto_asymmetric_encrypt	9
+crypto_asymmetric.c:151:14:tfm_crypto_asymmetric_decrypt	6

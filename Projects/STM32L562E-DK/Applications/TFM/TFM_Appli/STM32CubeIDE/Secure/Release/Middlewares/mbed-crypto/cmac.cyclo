@@ -1,0 +1,8 @@
+cmac.c:83:12:cmac_multiply_by_u	4
+cmac.c:168:13:cmac_xor_block	2
+cmac.c:202:5:mbedtls_cipher_cmac_starts	9
+cmac.c:242:5:mbedtls_cipher_cmac_update	11
+cmac.c:310:5:mbedtls_cipher_cmac_finish	12
+cmac.c:371:5:mbedtls_cipher_cmac_reset	4
+cmac.c:390:5:mbedtls_cipher_cmac	8
+cmac.c:426:5:mbedtls_aes_cmac_prf_128	8

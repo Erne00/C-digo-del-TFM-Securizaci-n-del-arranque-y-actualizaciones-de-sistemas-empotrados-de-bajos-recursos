@@ -1,0 +1,3 @@
+test_protections.c:366:13:TEST_PROTECTIONS_PrintTestingMenu	1
+test_protections.c:150:6:TEST_PROTECTIONS_Run_SecUserMem	22
+test_protections.c:105:6:TEST_PROTECTIONS_Run	5

@@ -1,0 +1,6 @@
+crypto_hash.c:27:14:tfm_crypto_hash_setup	7
+crypto_hash.c:75:14:tfm_crypto_hash_update	7
+crypto_hash.c:122:14:tfm_crypto_hash_finish	7
+crypto_hash.c:174:14:tfm_crypto_hash_verify	7
+crypto_hash.c:223:14:tfm_crypto_hash_abort	7
+crypto_hash.c:271:14:tfm_crypto_hash_clone	8

@@ -1,0 +1,5 @@
+tfm_psa_ns_api.c:14:10:psa_framework_version	1
+tfm_psa_ns_api.c:24:10:psa_version	1
+tfm_psa_ns_api.c:34:14:psa_connect	1
+tfm_psa_ns_api.c:44:14:psa_call	1
+tfm_psa_ns_api.c:71:6:psa_close	1

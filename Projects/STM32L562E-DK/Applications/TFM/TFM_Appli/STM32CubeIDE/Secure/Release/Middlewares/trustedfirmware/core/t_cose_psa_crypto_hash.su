@@ -1,0 +1,3 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/t_cose/src/t_cose_psa_crypto_hash.c:72:19:t_cose_crypto_hash_start	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/t_cose/src/t_cose_psa_crypto_hash.c:114:6:t_cose_crypto_hash_update	24	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/trustedfirmware/lib/t_cose/src/t_cose_psa_crypto_hash.c:152:1:t_cose_crypto_hash_finish	32	static

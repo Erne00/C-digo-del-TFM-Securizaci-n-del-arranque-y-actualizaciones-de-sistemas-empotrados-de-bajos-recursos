@@ -1,0 +1,4 @@
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pem.c:49:6:mbedtls_pem_init	0	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pem.c:230:5:mbedtls_pem_read_buffer	48	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pem.c:424:6:mbedtls_pem_free	8	static
+C:/STM32CubeL5_package/STM32Cube_FW_L5_V1.5.0/Middlewares/Third_Party/mbed-crypto/library/pem.c:438:5:mbedtls_pem_write_buffer	56	static

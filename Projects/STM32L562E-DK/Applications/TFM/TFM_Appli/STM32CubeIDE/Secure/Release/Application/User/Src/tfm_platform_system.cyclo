@@ -1,0 +1,4 @@
+core_cm33.h:2448:34:__NVIC_SystemReset	1
+tfm_platform_system.c:10:6:Error_Handler	0
+tfm_platform_system.c:17:6:tfm_platform_hal_system_reset	0
+tfm_platform_system.c:24:1:tfm_platform_hal_pin_service	1

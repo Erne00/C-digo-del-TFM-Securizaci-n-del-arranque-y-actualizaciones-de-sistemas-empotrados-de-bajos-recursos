@@ -1,0 +1,13 @@
+low_level_flash.c:272:27:Flash_GetVersion	1
+low_level_flash.c:277:31:Flash_GetCapabilities	1
+low_level_flash.c:289:16:Flash_Uninitialize	1
+low_level_flash.c:294:16:Flash_PowerControl	2
+low_level_flash.c:511:16:Flash_EraseChip	1
+low_level_flash.c:516:25:Flash_GetStatus	1
+low_level_flash.c:521:24:Flash_GetInfo	1
+low_level_flash.c:282:16:Flash_Initialize	1
+low_level_flash.c:125:13:is_range_secure.constprop	5
+low_level_flash.c:309:16:Flash_ReadData	4
+low_level_flash.c:352:16:Flash_ProgramData	9
+low_level_flash.c:428:16:Flash_EraseSector	7
+low_level_flash.c:611:6:NMI_Handler	6
